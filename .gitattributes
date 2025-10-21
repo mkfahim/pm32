@@ -1,0 +1,5 @@
+# Normalize all text files to use LF endings in the repo
+* text=auto
+
+# Shell scripts always use LF endings
+*.sh  text eol=lf
